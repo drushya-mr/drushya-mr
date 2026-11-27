@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Drushya M R 👋
 
-<!--
-**drushya-mr/drushya-mr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Science & Engineering Student at GM University
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer | Interested in building practical solutions through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+- Currently pursuing B.E. in Information Science & Engineering.
+- Interested in software development and problem-solving.
+- Building a foundation in Java and computer science fundamentals.
+- Enjoy exploring ideas and turning them into practical projects.
+
+### Tech Stack
+- **Languages:** Java, Python (project exposure)
+- **Tools:** Git, GitHub, VS Code
+- **Currently Exploring:** Data Structures & Algorithms, SQL, DBMS
+
+### Projects
+- **[Java Learning](https://github.com/drushya-mr/Java-Learning)** – Java programming practice and fundamentals.
+- **[SmartApply](https://github.com/drushya-mr/smartapply-portfolio)** – Hackathon project focused on simplifying job applications.
+- **[Namma Trip](https://github.com/drushya-mr/namma-trip)** – Karnataka tourism and personalized trip-planning platform.
+
+### Connect With Me
+- GitHub: [@drushya-mr](https://github.com/drushya-mr)
+
+---
+
+*Building skills, exploring ideas, and growing as a developer.*
